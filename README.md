@@ -21,3 +21,4 @@ I learned Python lists, loops and basic data analysis.
 - week2_output.jpg
 ### Result
 The data cleaning process was completed successfully.
+
