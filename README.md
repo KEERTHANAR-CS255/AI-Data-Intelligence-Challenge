@@ -9,3 +9,15 @@ MathWorks MATLAB and Simulink
 - week1_loop.py
 ### Learning Outcome
 I learned Python lists, loops and basic data analysis.
+
+## Week 2 - Data Cleaning
+- Created a Python program for data cleaning.
+- Removed empty values.
+- Removed duplicate values.
+- Saved the cleaned data in a CSV file.
+### Files
+- week2_cleaning.py
+- cleaned_data.csv
+- week2_output.jpg
+### Result
+The data cleaning process was completed successfully.
