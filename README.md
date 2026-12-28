@@ -22,3 +22,19 @@ I learned Python lists, loops and basic data analysis.
 ### Result
 The data cleaning process was completed successfully.
 
+## Week 3 - Data Analysis
+- Read the cleaned CSV dataset using Python.
+- Calculated total marks.
+- Calculated average marks.
+- Found the highest and lowest marks.
+- Displayed the analysis results.
+### Files
+- week3_analysis.py
+- week3_output.jpg
+### Results
+- Total Marks: 395
+- Average Marks: 79.0
+- Highest Marks: 90
+- Lowest Marks: 65
+### Conclusion
+Successfully completed data analysis using Python.
